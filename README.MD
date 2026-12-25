@@ -12,7 +12,6 @@ A fully functional e-commerce website with product management, shopping cart, ch
 ### 👤 Customer
 
 - Browse products by category (TOPS, BOTTOMS, FORMAL WEAR, EASY WEAR, ACCESSORIES)
-- Search products in real-time
 - View product details with size/quantity selection
 - Shopping cart with localStorage persistence
 - Checkout with order confirmation
